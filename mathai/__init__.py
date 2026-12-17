@@ -1,6 +1,9 @@
 from .ode import diffsolve as ode_solve
 from .ode import diffsolve_sep as ode_shift_term
 
+from .bivariate import Bivariate
+from .convert import to_bivariate, bivariate_inequality
+
 from .pde import solve_pde
 
 from .qm import hydrogen_gse, helium_gse, power_rule
